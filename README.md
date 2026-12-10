@@ -12,6 +12,12 @@ Based in Dallas, Texas.
 - dbt for analytics engineering and data transformation
 - Excel for ad hoc analysis and stakeholder reporting
 
+## Certifications
+
+- Microsoft Azure Data Fundamentals
+- AWS Cloud Practitioner
+- Snowflake SnowPro Associate
+
 ## Featured projects
 
 - [Snowflake and dbt ELT Pipeline](https://github.com/ananyas1999/snowflake-dbt-elt-pipeline) - ELT pipeline built with Snowflake, dbt, and GitHub
