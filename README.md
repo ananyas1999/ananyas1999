@@ -12,6 +12,14 @@ Based in Dallas, Texas.
 - dbt for analytics engineering and data transformation
 - Excel for ad hoc analysis and stakeholder reporting
 
+## Tech stack
+
+- **Languages:** SQL, Python
+- **Business intelligence:** Power BI, Tableau, Excel
+- **Data platforms:** Snowflake, dbt
+- **Cloud:** Microsoft Azure, AWS
+- **Focus areas:** KPI reporting, dashboard design, exploratory analysis, data transformation, automation
+
 ## Certifications
 
 - Microsoft Azure Data Fundamentals
