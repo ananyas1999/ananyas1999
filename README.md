@@ -33,6 +33,8 @@ Based in Dallas, Texas.
 - [Taylor Swift and Data Science](https://github.com/ananyas1999/TAYLOR-SWIFT-and-DATA-SCIENCE) - exploratory analysis and sentiment analysis of song lyrics with Python
 - [Weather Streaming](https://github.com/ananyas1999/weatherstreaming) - weather data pipeline with Python and Power BI reporting
 - [NeighborBean Cafe Mobile Targeting System](https://github.com/ananyas1999/NeighborBean-Cafe-Mobile-Targeting-System-project) - location-based targeting analysis for a cafe business
+- [Cirrhosis Outcome Prediction](https://github.com/ananyas1999/cirrhosis_outcome_prediction) - multi-class outcome prediction notebooks with MLflow experiment tracking
+- [Truck Fleet Analysis](https://github.com/ananyas1999/Truck-Fleet-Analysis) - telematics analysis of unsafe driving behaviors
 
 ## Connect
 
